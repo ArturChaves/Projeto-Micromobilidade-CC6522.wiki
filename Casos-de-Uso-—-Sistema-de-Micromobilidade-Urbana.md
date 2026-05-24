@@ -181,3 +181,7 @@ Descrição detalhada dos casos de uso do projeto.
 | **Fluxo principal** | 1. O administrador acessa a funcionalidade de gerenciamento de zonas.<br>2. O administrador cadastra ou edita uma zona de estacionamento.<br>3. O administrador define o tipo da zona (permitida, proibida, alta demanda ou silenciosa).<br>4. O sistema aplica os limites de velocidade quando aplicável.<br>5. O sistema confirma a atualização das zonas. |
 | **Fluxo Alternativo** | 2a. O administrador seleciona uma zona existente para editar seus dados. |
 | **Fluxo Exceção** | 5a. Caso os dados da zona sejam inválidos, o sistema informa o erro e solicita correção. |
+
+
+
+<img width="722" height="646" alt="image" src="https://github.com/user-attachments/assets/d0703c4c-c330-4700-a4a7-e8ee567e326a" />
